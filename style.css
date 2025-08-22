@@ -1,0 +1,528 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+
+:root{
+--White: hsl(0, 0%, 100%);  
+--Black: hsl(0, 0%, 0%);
+--Grey-200: hsl(0, 0%, 85%);
+}
+img{
+    max-width:100%;
+}
+
+.desktop{
+    display: none;
+}
+header .nav-links{
+    display: none;
+}
+header{
+    background:url('./images/mobile/image-hero.jpg') no-repeat center/cover;
+    height: 34rem;
+    padding: 2.4rem 1rem;
+    color: var(--White);
+    display: flex;
+    flex-direction: column;
+    gap:5rem;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+.deliver{
+    border: 3px solid var(--White);
+    padding: 1.5rem;
+    h1{
+        text-transform: uppercase;
+        font-size: 36px;
+        width: 200px;
+        font-weight: 300;
+    }
+}
+main{
+  padding: 6rem 1.2rem;
+}
+.gamer{
+    display: flex;
+    flex-direction: column;
+gap:2rem;
+
+}
+.gamer-text{
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
+    h1{
+        font-weight: 500;
+        text-transform: uppercase;
+    }
+    h1,p{
+        color: var(--Grey-200);
+        text-align: center;
+    }
+    p{
+        line-height: 22px;
+        width: 270px;
+
+        margin: auto;
+    }
+}
+.creation{
+    padding:  1rem 1.2rem;
+}
+.creation-header {
+    padding: 3rem;
+    h1{
+    
+        font-size: 35px;
+        font-weight: 500;
+        width: 400px; 
+        color: var(--Grey-200);
+        text-transform: uppercase;
+
+        
+    
+        
+    }
+    button{
+    display: none;
+    }
+
+}
+
+.deep p{
+position: relative;
+bottom: 40px;
+color:var(--White);
+text-transform: uppercase;
+}
+.deep img:hover{
+    opacity: 0.5;
+}
+.mobile-btn {
+    padding: 0.4rem;
+      width: 120px;
+    text-transform: uppercase;
+    color: var(--Black);
+    background-color: var(--White);
+    border: 1px solid var(--Grey-200); 
+    margin-left:150px ;
+ 
+}
+.mobile-btn button:hover{
+    background-color:var(--Black);
+    color: var(--White);
+}
+footer{
+    background-color: var(--Black);
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
+    color: var(--White);
+    
+    
+
+}
+.loop{
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    gap:1rem;
+}
+ .nav-link {
+    display: flex;
+    flex-direction: column;
+    gap:2rem;
+    li{
+        list-style-type: none;
+        
+    }
+  a {
+ color: var(--White);
+ text-decoration: none;
+
+}
+
+ }
+.studio{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:2rem;
+}
+.only{
+    display: flex;
+    gap:1rem;
+}
+@media screen and (min-width:768px) {
+    .mobile, .all {
+        display: none;
+    }
+    .desktop, header .nav-links{
+        display: block;
+    }
+    header{
+        background:url('./images/desktop/image-hero.jpg') no-repeat center/cover;
+        
+    padding: 2rem 8rem;
+    display: flex;
+    flex-direction: column;
+    gap:4rem;
+    }
+   header ul:first-of-type{
+        display: flex;
+        list-style-type:none ;
+        gap:1rem;
+     a {
+            color: var(--White)    ;
+        }
+        
+    }
+    .nav-links li a{
+    color: var(--White);
+    text-decoration: none;
+    padding-bottom: 3px;
+}
+.nav-class:hover{
+    border-bottom: 2px solid var(--White);
+    
+}
+main{
+    padding: 7rem 8rem;
+}
+.deliver{
+    padding: 1rem  3rem 1rem 1rem  ;
+    width: 60%;
+    margin-top: 40px;
+    
+    h1{
+        font-size: 70px;
+        width:85%;
+  
+    }
+}
+.gamer{
+    position: relative;
+
+    flex-direction: row;
+}
+.fig{
+    max-width: 700px;
+    height: 350px;   
+    flex: 1;
+}
+.fig img{
+    width: 100%;
+    height: 100%;
+
+}
+.gamer-text{
+    flex: 1;
+    height: 15rem;
+    background-color: var(--White);
+    padding: 3rem 3rem 0rem 3rem;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    
+    
+    
+h1{
+width: 330px;
+text-align: left;
+padding-left:1rem ;
+}
+   h1,p{
+    line-height: 25px;
+   }
+p{
+width: 410px;
+text-align: left;
+
+}   
+}
+.creation{
+ padding:8rem 2rem  5rem 0rem;
+ display: flex;
+ flex-direction: column;
+ gap:2rem
+}
+.creation-header{
+    display: flex;
+    justify-content: space-between;
+    padding: 0.1rem;
+        
+    
+ button{
+    display: block;
+     padding: 0.4rem;
+      width: 120px;
+    text-transform: uppercase;
+    color: var(--Black);
+    background-color: var(--White);
+    border: 1px solid var(--Grey-200); 
+    margin-left:150px ;
+ 
+}
+}
+.mobile-btn{
+    display: none;
+}
+.first,.second{
+    display: flex;
+    gap:2rem;
+}
+.deep p{
+position: relative;
+bottom: 50px;
+}
+footer{
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 1rem 2rem 0rem 5rem;
+
+}
+.loop {
+   flex-direction: column;
+   align-items: start;
+   
+}
+.nav-link{
+    flex-direction: row;
+}
+.studio{
+    align-items: end;
+}
+aside p{
+    color: var(--Grey-200);
+}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+ header{
+    background-image: url('./images/desktop/image-hero.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 26rem;
+    padding: 2rem 5rem;
+    display: flex;
+    flex-direction: column;
+    gap:4rem;
+
+    
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+     padding: 3rem; 
+  
+}
+.nav-links{
+    display: flex;
+    list-style-type: none;
+    gap:1rem; 
+  
+  
+}
+.nav-links li a{
+    color: var(--White);
+    text-decoration: none;
+    padding-bottom: 3px;
+}
+.nav-class:hover{
+    border-bottom: 2px solid var(--White);
+    
+}
+.deliver{
+    border: 1px solid var(--Grey-200);
+    width: 300px;
+    height: auto;
+    padding: 1rem 3rem 1rem 1rem;
+
+}
+.deliver h1{
+    color: var(--White);
+    text-transform: uppercase;
+    font-size: 30px;
+}
+main{
+    padding: 5rem;
+    
+    
+}
+.gamer{
+    display: flex;
+    position: relative;
+ 
+}
+
+.fig{
+    min-width: 420px;
+    height: 350px;   
+}
+.fig img{
+    width: 100%;
+    height: 100%;
+
+}
+.gamer-text{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap:2rem;
+    min-width: 100px; 
+    position: absolute;
+    padding: 2rem 2rem 0rem 2rem;
+    background-color: var(--White);
+    bottom:  0px;
+    width: 40%;
+    left:400px;
+    h1{
+        text-transform: uppercase;
+
+}
+}
+.gamer-text p{
+color:var(--Grey-200);
+}
+.creation{
+ padding: 4rem 0rem 4rem 0rem;
+ display: flex;
+ flex-direction: column;
+ gap: 3rem
+}
+.creation-header{
+   
+    display: flex;
+    justify-content: space-between;
+    h1{
+        text-transform: uppercase;
+        color: var(--Grey-200);
+        
+    }
+}
+.creation-header button{
+    padding: 0.3rem;
+    width: 100px;
+    text-transform: uppercase;
+    color: var(--Black);
+    background-color: var(--White);
+    border: 1px solid var(--Grey-200);
+position: relative;
+right: 72px;
+}
+.creation-header button:hover{
+    background-color:var(--Black);
+    color: var(--White);
+}
+
+.first,.second{
+    display: flex;
+    gap:2rem;
+    
+}
+.deep p{
+    text-transform: uppercase;
+     color: var(--White); 
+    position: relative;
+    bottom: 70px;
+    left:50px
+}
+
+
+footer{
+    background-color: var(--Black);
+    padding: 3rem;
+    display: flex;
+    justify-content: space-between;
+    gap:2rem;
+}
+
+.loop{
+    display: flex;
+    flex-direction: column;
+    gap:1rem
+}
+.studio{
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
+}
+aside p{
+    color: var(--Grey-200) ;
+    position: relative;
+    right:110px
+}
+.only {
+    display: flex;
+    gap:1rem
+}
+.only :hover{
+border-bottom: 2px solid white;
+
+}  */
